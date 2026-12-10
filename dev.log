@@ -1,0 +1,130 @@
+
+> os-rust-guide@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.5.29
+   - Local:        http://localhost:3000
+   - Network:      http://21.0.3.15:3000
+
+ ✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+ ✓ Ready in 1318ms
+ ○ Compiling / ...
+ ✓ Compiled / in 4s (671 modules)
+ GET / 200 in 4497ms
+ GET / 200 in 3257ms
+ GET / 200 in 75ms
+ GET / 200 in 54ms
+ GET / 200 in 49ms
+ GET / 200 in 104ms
+ GET / 200 in 62ms
+ GET / 200 in 63ms
+ GET / 200 in 105ms
+ GET / 200 in 57ms
+ GET / 200 in 184ms
+ GET / 200 in 52ms
+ GET / 200 in 46ms
+ ○ Compiling /ch/[slug] ...
+ ✓ Compiled /ch/[slug] in 595ms (681 modules)
+ GET /ch/resources 200 in 1350ms
+ GET /ch/intro 200 in 100ms
+ GET /ch/allocators 200 in 133ms
+ GET /ch/interrupts 200 in 292ms
+ ✓ Compiled /search in 374ms (688 modules)
+ GET /search 200 in 618ms
+ GET / 200 in 72ms
+ GET /search 200 in 44ms
+ GET /ch/intro 200 in 900ms
+ GET /ch/vga 200 in 247ms
+ GET /ch/paging 200 in 441ms
+ GET /ch/intro 200 in 154ms
+ GET /ch/nonexistent 404 in 208ms
+ GET / 200 in 61ms
+ GET /ch/paging 200 in 479ms
+ GET / 200 in 55ms
+ ✓ Compiled in 522ms (702 modules)
+ ✓ Compiled in 196ms (702 modules)
+ GET / 200 in 248ms
+ GET /ch/paging 200 in 532ms
+ GET /ch/paging 200 in 481ms
+ GET /ch/allocators 200 in 646ms
+ GET /ch/intro 200 in 123ms
+ GET /ch/setup 200 in 91ms
+ GET /ch/freestanding 200 in 94ms
+ GET /ch/minimal-kernel 200 in 84ms
+ GET /ch/vga 200 in 114ms
+ GET /ch/interrupts 200 in 257ms
+ GET /ch/paging 200 in 100ms
+ GET /ch/paging-impl 200 in 47ms
+ GET /ch/heap 200 in 76ms
+ GET /ch/allocators 200 in 93ms
+ GET /ch/multitasking 200 in 89ms
+ GET /ch/testing 200 in 65ms
+ GET /ch/beyond 200 in 94ms
+ GET /ch/resources 200 in 89ms
+ GET / 200 in 89ms
+ GET /search 200 in 42ms
+ GET / 200 in 45ms
+ GET /ch/intro 200 in 587ms
+ GET /ch/interrupts 200 in 418ms
+ GET /search 200 in 54ms
+ GET /ch/multitasking 200 in 326ms
+ GET /ch/intro 200 in 258ms
+ GET /ch/resources 200 in 883ms
+ GET /search 200 in 97ms
+ GET / 200 in 47ms
+ GET / 200 in 60ms
+ GET / 200 in 94ms
+ GET / 200 in 43ms
+ GET / 200 in 69ms
+ GET / 200 in 98ms
+ GET / 200 in 51ms
+ GET /ch/paging-impl 200 in 47ms
+ GET / 200 in 26ms
+ GET /ch/multitasking 200 in 50ms
+ GET / 200 in 54ms
+ GET / 200 in 52ms
+ GET / 200 in 67ms
+ GET / 200 in 49ms
+ GET / 200 in 50ms
+ GET / 200 in 96ms
+ GET / 200 in 50ms
+ GET / 200 in 50ms
+ GET /ch/freestanding 200 in 103ms
+ GET / 200 in 54ms
+ GET / 200 in 48ms
+ ✓ Compiled in 685ms (688 modules)
+ ✓ Compiled in 1016ms (694 modules)
+ ✓ Compiled in 820ms (694 modules)
+ ✓ Compiled in 277ms (694 modules)
+ ✓ Compiled in 168ms (694 modules)
+ ✓ Compiled in 768ms (694 modules)
+ ✓ Compiled in 794ms (694 modules)
+ ✓ Compiled in 144ms (443 modules)
+ ✓ Compiled in 348ms (694 modules)
+ ✓ Compiled in 121ms (443 modules)
+ ✓ Compiled in 104ms (443 modules)
+ ✓ Compiled in 477ms (708 modules)
+ ✓ Compiled in 197ms (694 modules)
+ GET / 200 in 216ms
+ GET / 200 in 53ms
+ GET /ch/intro 200 in 133ms
+ GET /ch/uefi 200 in 217ms
+ GET /ch/smp 200 in 347ms
+ GET /ch/minimal-kernel 200 in 72ms
+ GET /ch/vga 200 in 77ms
+ GET /ch/beyond 200 in 89ms
+ GET /ch/resources 200 in 98ms
+ GET /search 200 in 69ms
+ GET /ch/nonexistent 404 in 41ms
+ GET / 200 in 42ms
+ GET / 200 in 197ms
+ GET /ch/uefi 200 in 1016ms
+ GET /ch/smp 200 in 350ms
+ GET /ch/smp 200 in 527ms
+ GET /ch/smp 200 in 365ms
+ GET /ch/uefi 200 in 923ms
